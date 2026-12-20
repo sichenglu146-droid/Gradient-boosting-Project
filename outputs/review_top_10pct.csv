@@ -1,0 +1,3 @@
+model,reviewed,positive_cases_found,precision_at_10pct,recall_at_10pct
+Logistic regression,6150,1633,0.2655284552845528,0.32890231621349447
+LightGBM,6150,1727,0.2808130081300813,0.3478348439073515

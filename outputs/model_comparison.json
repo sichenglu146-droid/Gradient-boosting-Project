@@ -1,0 +1,22 @@
+[
+  {
+    "model": "Logistic regression",
+    "selected_parameters": {
+      "logisticregression__C": 0.1
+    },
+    "cv_roc_auc_mean": 0.7453793906653438,
+    "cv_roc_auc_sd": 0.0015497515809028601,
+    "test_roc_auc": 0.7489676880332193,
+    "test_average_precision": 0.23066384335459394
+  },
+  {
+    "model": "LightGBM",
+    "selected_parameters": {
+      "lgbmclassifier__num_leaves": 15
+    },
+    "cv_roc_auc_mean": 0.7548962626474397,
+    "cv_roc_auc_sd": 0.0013508070150415612,
+    "test_roc_auc": 0.7602868314787758,
+    "test_average_precision": 0.25196220231033484
+  }
+]
